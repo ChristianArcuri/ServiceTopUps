@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+		<PackageReference Include="FluentValidation" Version="11.9.2" />
+		<PackageReference Include="Intermex.Online.Common.Services.Definitions" Version="1.0.69" />
+		<PackageReference Include="Microsoft.ApplicationInsights" Version="2.22.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="8.0.0" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="SendGrid" Version="9.29.3" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Remove="Application\Use Cases\Products\" />
+	  <None Remove="Application\DataAccess\WireTransac\" />
+	  <None Remove="Application\Use Cases\Transaction\" />
+	  <None Remove="Application\DataAccess\WireSecurity\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Application\Use Cases\Products\" />
+	  <Folder Include="Application\DataAccess\WireTransac\" />
+	  <Folder Include="Application\Use Cases\Transaction\" />
+	  <Folder Include="Application\DataAccess\WireSecurity\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Remove="Application\Use Cases\Products\" />
+	  <None Remove="Application\HtmlTemplates\" />
+	  <None Remove="Application\Use Cases\Receipt\" />
+	  <None Remove="Application\DataAccess\Connections\" />
+	  <None Remove="Entities\Wiresearch\" />
+	  <None Remove="Application\DataAccess\TopUps\" />
+	  <None Remove="Entities\TopUps\" />
+	  <None Remove="Application\Mappings\" />
+	  <None Remove="Application\Helpers\" />
+	  <None Remove="Application\Use Cases\Location\" />
+	  <None Remove="Application\Use Cases\Recipient\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Application\Use Cases\Products\" />
+	  <Folder Include="Application\HtmlTemplates\" />
+	  <Folder Include="Application\Use Cases\Receipt\" />
+	  <Folder Include="Application\DataAccess\Connections\" />
+	  <Folder Include="Entities\Wiresearch\" />
+	  <Folder Include="Application\DataAccess\TopUps\" />
+	  <Folder Include="Entities\TopUps\" />
+	  <Folder Include="Application\Mappings\" />
+	  <Folder Include="Entities\WireTransac\" />
+	  <Folder Include="Application\Helpers\" />
+	  <Folder Include="Application\Use Cases\Location\" />
+	  <Folder Include="Application\Use Cases\Recipient\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Update="Application\HtmlTemplates\ReceiptTemplate.html">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+</Project>

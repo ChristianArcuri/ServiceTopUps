@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Intermex.Online.Common.Services.Definitions" Version="1.0.69" />
+    <PackageReference Include="Dapper" Version="2.1.44" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ServiceTopUps.Core\ServiceTopUps.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Connections\" />
+    <None Remove="Repositories\TopUps\" />
+    <None Remove="Repositories\WireTransac\" />
+    <None Remove="Repositories\WireSecurity\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Connections\" />
+    <Folder Include="Repositories\TopUps\" />
+    <Folder Include="Repositories\WireTransac\" />
+    <Folder Include="Repositories\WireSecurity\" />
+  </ItemGroup>
+</Project>
